@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Car Final Results.xlsx
+subplot.png
+subplot_2.png
